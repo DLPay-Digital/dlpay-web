@@ -1,16 +1,16 @@
 {
   "fuente": "ExchangeRate-API (open.er-api.com), tasa de referencia de mercado",
-  "actualizado": "2026-12-10T00:02:32.000Z",
+  "actualizado": "2026-12-11T00:02:31.000Z",
   "unidad": "CLP por 1 unidad de la divisa",
   "tasas": {
-    "USD": 1027.859951,
-    "EUR": 1118.387856,
-    "ARS": 0.632749,
-    "BRL": 180.64713,
-    "COP": 0.293854,
-    "CRC": 2.322677,
-    "MXN": 51.964732,
-    "PEN": 296.5758,
-    "ZAR": 59.176848
+    "USD": 1024.149419,
+    "EUR": 1106.735099,
+    "ARS": 0.629049,
+    "BRL": 179.350461,
+    "COP": 0.291684,
+    "CRC": 2.298922,
+    "MXN": 51.40686,
+    "PEN": 294.426356,
+    "ZAR": 58.363146
   }
 }
